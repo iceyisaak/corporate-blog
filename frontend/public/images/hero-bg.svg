@@ -1,0 +1,15 @@
+<svg width="1200" height="600" viewBox="0 0 1200 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="600" fill="url(#gradient)"/>
+  <g opacity="0.1">
+    <circle cx="200" cy="150" r="100" fill="white"/>
+    <circle cx="1000" cy="450" r="150" fill="white"/>
+    <circle cx="600" cy="300" r="200" fill="white"/>
+  </g>
+  <defs>
+    <linearGradient id="gradient" x1="0" y1="0" x2="1200" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E3A8A"/>
+      <stop offset="0.5" stop-color="#1D4ED8"/>
+      <stop offset="1" stop-color="#0891B2"/>
+    </linearGradient>
+  </defs>
+</svg>
