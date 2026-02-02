@@ -1,5 +1,7 @@
 # Corporate Blog
 
+Repo: https://github.com/iceyisaak/corporate-blog
+
 A modern corporate blog for small businesses built with FastAPI backend and React/TypeScript frontend.
 
 ## Features
